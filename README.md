@@ -13,3 +13,17 @@ docker run --rm \
   --additional-properties=apiPackage=org.sageDelta.auth_service.api,modelPackage=org.sageDelta.auth_service.model,useSpringBoot3=true,interfaceOnly=true,useJakartaEe=true,javaVersion=21 \
    --skip-validate-spec
 ```
+
+## password-mananger
+docker command 
+
+```bash
+docker run --rm \
+  -v ${PWD}:/local \
+  openapitools/openapi-generator-cli:latest generate \
+  -i /local/password-manager.yaml \
+  -g spring \
+  -o /local/target \
+  --additional-properties=apiPackage=com.kekkaishield.api,modelPackage=com.kekkaishield.model,useSpringBoot3=true,interfaceOnly=true,useJakartaEe=true,javaVersion=21 \
+   --skip-validate-spec
+```
