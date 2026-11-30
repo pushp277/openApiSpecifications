@@ -24,6 +24,6 @@ docker run --rm \
   -i /local/password-manager.yaml \
   -g spring \
   -o /local/target \
-  --additional-properties=apiPackage=com.kekkaishield.api,modelPackage=com.kekkaishield.model,useSpringBoot3=true,interfaceOnly=true,useJakartaEe=true,javaVersion=21 \
+  --additional-properties=apiPackage=com.kekkaishield.passwordManager.api,modelPackage=com.kekkaishield.passwordManager.model,useSpringBoot3=true,interfaceOnly=true,useJakartaEe=true,javaVersion=21 \
    --skip-validate-spec
 ```
